@@ -11,7 +11,7 @@ h1,h2,h3,.marca{font-family:"Titulos","Titulos respaldo",sans-serif;font-weight:
 .caja{max-width:1180px;margin:auto;padding-inline:20px}
 header{position:sticky;top:0;z-index:5;background:var(--blanco);border-bottom:3px solid var(--alum)}
 header .caja{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-block:12px}
-.marca{font-size:1.4rem}.marca span{color:var(--acento)}
+.marca{font-size:1.4rem;display:inline-flex;align-items:center;gap:10px}.marca span{color:var(--acento)}.logo-header{height:42px;width:auto;display:block}
 nav{display:flex;gap:20px}nav a{color:var(--tinta);text-decoration:none;font-weight:700}nav a:hover{color:var(--acento)}
 section{padding-block:72px;scroll-margin-top:60px}
 .hero .caja{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
